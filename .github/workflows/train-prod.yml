@@ -3,6 +3,7 @@ name: Train model in prod (PR comment)
 on:
   issue_comment:
     types: [created]
+    pull-requests: write
 
 permissions:
   contents: read
